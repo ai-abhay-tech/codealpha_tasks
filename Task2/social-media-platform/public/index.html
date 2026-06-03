@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniGram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH CONTAINER -->
+
+<div class="auth-container" id="authContainer">
+
+    <!-- LOGIN -->
+
+    <div class="auth-box" id="loginBox">
+
+        <h1>MiniGram</h1>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p>
+            Don't have account?
+            <span onclick="showRegister()">
+                Register
+            </span>
+        </p>
+
+    </div>
+
+    <!-- REGISTER -->
+
+    <div class="auth-box hidden" id="registerBox">
+
+        <h1>Create Account</h1>
+
+        <input type="text" id="registerUsername" placeholder="Username">
+
+        <input type="email" id="registerEmail" placeholder="Email">
+
+        <input type="password" id="registerPassword" placeholder="Password">
+
+        <button onclick="register()">
+            Register
+        </button>
+
+        <p>
+            Already have account?
+            <span onclick="showLogin()">
+                Login
+            </span>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- APP -->
+
+<div class="app hidden" id="app">
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MiniGram
+        </div>
+
+        <input type="text" placeholder="Search users">
+
+        <div class="nav-links">
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- MAIN -->
+
+    <div class="main">
+
+        <!-- LEFT -->
+
+        <div class="left-sidebar">
+
+            <div class="profile-card">
+
+                <img src="https://i.pravatar.cc/150">
+
+                <h3 id="profileUsername">
+                    Username
+                </h3>
+
+                <p>Full Stack Developer</p>
+
+            </div>
+
+        </div>
+
+        <!-- FEED -->
+
+        <div class="feed">
+
+            <div class="create-post">
+
+                <textarea id="postContent" placeholder="Share your thoughts"></textarea>
+
+                <button onclick="createPost()">
+                    Post
+                </button>
+
+            </div>
+
+            <div id="posts"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
